@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="{{ site.language | default('en') }}">
+  <head>
+    {% include "partials/head.njk" %}
+  </head>
+  <body class="min-h-screen flex flex-col" data-controller="reading-progress">
+    <main class="flex-1">
+      {{ content | safe }}
+    </main>
+
+    {% include "partials/footer.njk" %}
+    {% include "partials/scripts.njk" %}
+  </body>
+</html>

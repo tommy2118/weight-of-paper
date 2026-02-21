@@ -1,0 +1,20 @@
+---
+layout: layouts/base.njk
+---
+
+<article class="px-4 py-16 md:py-24">
+  <header class="text-center mb-12 md:mb-16">
+    <h1 class="font-story text-3xl md:text-4xl italic text-text mb-3">
+      {{ title }}
+    </h1>
+    <p class="font-ui text-sm text-text-muted tracking-wide uppercase">
+      {{ author }}
+    </p>
+  </header>
+
+  <hr class="mx-auto w-16 border-t border-accent mb-12 md:mb-16">
+
+  <div class="prose-story">
+    {{ content | safe }}
+  </div>
+</article>
